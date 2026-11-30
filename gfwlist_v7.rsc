@@ -2483,7 +2483,6 @@
     "matters.town";
     "matthewdgreen.wordpress.com";
     "mattwilcox.net";
-    "max.com";
     "mc.yandex.ru";
     "mcadforums.com";
     "mcaf.ee";
@@ -4535,4 +4534,4 @@
 /ip dns cache flush
 
 # Log completion
-/log info "GFW domain list updated with 4519 domains"
+/log info "GFW domain list updated with 4518 domains"
