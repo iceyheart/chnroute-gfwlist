@@ -16,6 +16,7 @@ docker.io
 free.hr
 fuckip.me
 gimy115.top
+github.githubassets.com
 gspe1-ssl.ls.apple.com
 hdhive.com
 hysteria.network
@@ -33,4 +34,3 @@ xiaoya.pro
 zhuifan.link
 zoot.plus
 zouter.io
-github.githubassets.com
