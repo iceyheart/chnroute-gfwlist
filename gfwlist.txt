@@ -1525,7 +1525,6 @@ git.io
 gitbook.io
 github.blog
 github.com
-github.githubassets.com
 github.io
 githubassets.com
 githubcopilot.com
