@@ -49,7 +49,7 @@ jobs:
     - name: Prepare Data Directory and Build gfwlist.dat
       run: |
         mkdir -p build_data
-        cp gfwlist.txt build_data/gfw
+        awk 'NF && $1 !~ /^#/ { if ($1 ~ /^(domain:|full:|regexp:|keyword:|include:)/) print $1; else print "domain:" $1 }' gfwlist.txt > build_data/gfw
         go install github.com/v2fly/domain-list-community@latest
         $(go env GOPATH)/bin/domain-list-community -datapath=build_data -outputname=gfwlist.dat -outputdir=./
         rm -rf build_data
