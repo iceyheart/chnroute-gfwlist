@@ -3119,6 +3119,7 @@
     "pximg.net";
     "python.com.tw";
     "qbittorrent.org";
+    "qgcmz.com";
     "qgirl.com.tw";
     "qi-gong.me";
     "qianbai.tw";
@@ -4128,6 +4129,7 @@
     "w-pool.com";
     "w3s.link";
     "waffle1999.com";
+    "waifulabs.com";
     "wainao.me";
     "walletconnect.com";
     "walletconnect.org";
@@ -4366,6 +4368,7 @@
     "xn--noss43i.com";
     "xn--oiq.cc";
     "xn--p8j9a0d9c9a.xn--q9jyb4c";
+    "xn--tiq30f9x7a5ym3tz.com";
     "xn--u2u927b.com";
     "xn--vuqv2cf7wzyig79c.com";
     "xnpool.com";
@@ -4534,4 +4537,4 @@
 /ip dns cache flush
 
 # Log completion
-/log info "GFW domain list updated with 4518 domains"
+/log info "GFW domain list updated with 4521 domains"
