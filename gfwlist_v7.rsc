@@ -1155,6 +1155,7 @@
     "eevpn.com";
     "efksoft.com";
     "efukt.com";
+    "ehgt.org";
     "eic-av.com";
     "eireinikotaerukai.com";
     "eksisozluk.com";
@@ -2175,6 +2176,7 @@
     "itemfix.com";
     "itiger.com";
     "itigerup.com";
+    "itsacg.com";
     "itshidden.com";
     "itweet.net";
     "iuhrdf.org";
@@ -2746,6 +2748,7 @@
     "nfscofficial.com";
     "nftstorage.link";
     "nga.mil";
+    "nhentai.com";
     "nhentai.net";
     "nic.cz.cc";
     "nic.gov";
@@ -4540,4 +4543,4 @@
 /ip dns cache flush
 
 # Log completion
-/log info "GFW domain list updated with 4524 domains"
+/log info "GFW domain list updated with 4527 domains"
